@@ -23,7 +23,8 @@ import {
   FiList,
   FiGrid,
   FiSlash,
-  FiAlertTriangle
+  FiAlertTriangle,
+  FiSmartphone
 } from "react-icons/fi";
 import { useModal } from "@/components/ModalContext";
 
